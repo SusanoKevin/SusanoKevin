@@ -1,6 +1,6 @@
 ## Hi, I'm Susano Kevin
 
-AI engineer and IT support specialist in Milwaukee, WI. I build LLM-powered tools with Python, test them with Playwright, and bring three years of university help desk and desktop support experience to every project. M.S. in IT Management (AI & Data Analytics), UW-Milwaukee.
+AI engineer and IT support specialist in Milwaukee, WI. I build LLM-powered tools with Python, test them with Playwright, and bring three years of university help desk and desktop support experience to every project. M.S. in IT Management (AI & Data Analytics), UW-Milwaukee. I get productive on new systems quickly: at Excellerate I directed and validated 129 AI-assisted Playwright tests across an applicant tracking app and an ERP app, and found 11 defects for developers to fix.
 
 Looking for AI engineer, AI automation, and IT support / help desk roles in Wisconsin, open to relocation, or remote. I'm especially interested in AI for IT service management: ticket triage, knowledge base search, and self-service assistants.
 
@@ -8,7 +8,7 @@ Looking for AI engineer, AI automation, and IT support / help desk roles in Wisc
 
 - **[Customer Support AI Agent](https://github.com/SusanoKevin/customer-support-ai-agent) ([live demo](https://customer-support-ai-agent-nine.vercel.app)):** an AI front desk for a SaaS billing team, with streaming chat and live two-way voice (Gemini Live, with barge-in) over one shared agent session. It verifies the customer, answers from policy with citations (RAG over Postgres pgvector, gated by a measured similarity threshold), and files every refund request as a ticket with a triage note for a person to decide: it has no tool that can move money. A human handoff API lets a helpdesk or ITSM tool approve or deny refunds, take over a chat, and pause the AI; a support team view in the demo plays that side. Routing, identity checks, and refund rules run in server code, and promise and citation checks run before any answer streams. In a 43-scenario live eval, 41 passed first time (the 2 misses were free-tier capacity) and no run wrote a refund or made a promise. FastAPI backend with a typed SSE event contract, Next.js frontend, per-step latency, token, and cost tracing, rate limits, 282 backend tests (95% coverage) and 84 frontend tests in CI, deployed on Render and Vercel.
 - **AI data analyst prototype (Excellerate Education Solutions, private):** shows dashboards and predicts student attendance rates and exam scores from PostgreSQL and SQL Server data. Full stack in Python and TypeScript: a 13-tool LangGraph ReAct agent with RAG over ChromaDB (Ollama embeddings and LLMs), an SSE-streaming FastAPI backend (Pydantic, Uvicorn) with JWT auth, rate limiting, and Redis, a React + Tailwind frontend, and an MCP server exposing its tools to Claude Code, all run in Docker and Docker Compose. I also set up role-based access control and monitored API and token usage in Grafana and Prometheus.
-- **Playwright test suites (Excellerate, private):** TypeScript end-to-end tests for an ERP and an applicant tracking web app.
+- **Playwright test suites (Excellerate, private):** TypeScript end-to-end tests for an applicant tracking app (123 tests) and an ERP app (6 tests). 129 AI-assisted tests directed and validated, 11 ATS defects found for developers to fix.
 - **[Churn-Predictor](https://github.com/SusanoKevin/Churn-Predictor):** Random Forest churn classifier with SMOTE on the Kaggle Telco dataset, served through a Streamlit app.
 - **[LangrisserBot](https://github.com/SusanoKevin/LangrisserBot):** Discord slash-command bot (discord.py) with game data that auto-refreshes every 4 hours.
 
@@ -18,6 +18,7 @@ Looking for AI engineer, AI automation, and IT support / help desk roles in Wisc
 - 8 to 15 tickets a day, 20 to 30+ at semester start, tracked in TeamDynamix and Track-IT within response targets
 - Windows imaging and deployment, hardware repair (RAM, SSDs), printers, classroom AV, Wi-Fi and VPN troubleshooting
 - Knowledge base guides, user training, and supervising student workers
+- Spotted that about 90% of tickets were email and student portal lockouts, and wrote a screenshot guide to the password reset page for the support site
 
 ### Skills
 
